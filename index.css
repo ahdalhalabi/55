@@ -1,0 +1,157 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+/* Page 1 */
+body
+{
+    background-color: pink;
+}
+
+.contener1
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+img
+{
+    width: 200px;
+    border-radius: 50%;
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+
+.heading1
+{
+    margin-bottom: 40px;
+}
+
+.head1
+{
+    font-size: 54px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.head2
+{
+    text-align: center;
+    font-size: 35px;
+    font-style: italic;
+}
+
+/* بدي اسوي انيمشن لا تنسى لل كلام */
+
+
+button
+{
+    padding: 8px 20px ;
+    font-size: 20px;
+    background-color: black;
+    color: white;
+}
+
+/* **************************************************************** */
+/* Page 2 */
+
+
+
+ .head3
+{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(165, 20, 44);
+    margin: 5px 50px 0px 50px;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.form 
+{
+    margin-top:10px;
+    margin-left: 50px;
+}
+.form input ,select
+{
+    text-align: center;
+    margin-top: 5px;
+    outline: none;
+    border: none;
+    padding:10px 3px;
+    /* background-color: rgb(61, 84, 67); */
+    color: black;
+    border-radius: 5px;
+} 
+.form input::placeholder
+{
+    color: black;
+    font-size: 17px;
+} 
+
+#date
+{
+    margin-left: 25px;
+}
+
+#count
+{
+    margin-left: 80px;
+}
+
+
+select optgroup option
+{
+    font-size: 17px;
+}
+
+
+#typecity
+{
+    margin-left: 35px;
+}
+
+#total
+{
+    margin-left: 90px;
+}
+
+#typeorder
+{
+    margin-left: 55px;
+}
+#note
+{
+    margin-left: 83px;
+}
+
+#btn2
+{
+    margin-left:118px ;
+    outline: none;
+    border: none;
+    margin-top: 10px;
+    background-color:  rgb(165, 20, 44);
+
+}
+/* table
+{
+    width: 50%;
+    margin: auto;
+}
+.thead1
+{
+    background-color: rgb(3, 105, 3);
+    color: white;
+    text-align: center;
+    
+    
+}
+
+thead tr td
+{
+    border-radius:2px;
+    padding: 2px 1.5px;
+} */
